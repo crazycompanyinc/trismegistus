@@ -1,13 +1,13 @@
 import pytest
 
-from hermes.kernel import Kernel
-from hermes.kernel.clock import Clock
-from hermes.kernel.config import Config
-from hermes.kernel.events import EventBus
-from hermes.kernel.memory import SharedMemory
-from hermes.kernel.process import AgentProcessManager, AgentStatus
-from hermes.kernel.router import MessageRouter
-from hermes.kernel.security import SecurityManager
+from trismegistus.kernel import Kernel
+from trismegistus.kernel.clock import Clock
+from trismegistus.kernel.config import Config
+from trismegistus.kernel.events import EventBus
+from trismegistus.kernel.memory import SharedMemory
+from trismegistus.kernel.process import AgentProcessManager, AgentStatus
+from trismegistus.kernel.router import MessageRouter
+from trismegistus.kernel.security import SecurityManager
 
 
 @pytest.mark.asyncio

@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hermes-agent-os"
+name = "trismegistus"
 version = "0.1.0"
-description = "HERMES: The Agent Operating System"
+description = "TRISMEGISTUS: The Agent Operating System"
 requires-python = ">=3.10"
 dependencies = [
   "click>=8.1",

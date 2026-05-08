@@ -1,6 +1,6 @@
 from click.testing import CliRunner
 
-from hermes.cli.main import cli
+from trismegistus.cli.main import cli
 
 
 def test_cli_init_and_agent_flow():

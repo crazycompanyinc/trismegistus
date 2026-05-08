@@ -1,6 +1,6 @@
 import pytest
 
-from hermes.kernel import Kernel
+from trismegistus.kernel import Kernel
 
 
 @pytest.mark.asyncio

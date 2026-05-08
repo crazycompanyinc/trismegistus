@@ -1,7 +1,7 @@
 import pytest
 
-from hermes.kernel import Kernel
-from hermes.subsystems import SUBSYSTEM_SPECS, create_default_subsystems, create_subsystem, get_spec
+from trismegistus.kernel import Kernel
+from trismegistus.subsystems import SUBSYSTEM_SPECS, create_default_subsystems, create_subsystem, get_spec
 
 
 @pytest.mark.parametrize("spec", SUBSYSTEM_SPECS)

@@ -1,14 +1,14 @@
-# Design Document: HERMES — The Agent Operating System
+# Design Document: TRISMEGISTUS — The Agent Operating System
 
 ## Vision
 Unify all 21 projects into a single cohesive platform: an Operating System for AI agents.
 Like Linux unified boot, process management, memory, filesystem, networking — 
-HERMES unifies agent lifecycle, communication, coordination, security, finance, and evolution.
+TRISMEGISTUS unifies agent lifecycle, communication, coordination, security, finance, and evolution.
 
 ## Core Insight
 The biggest unsolved paradigm in agentic programming is: **there is no operating system for agents**.
 Every team builds ad-hoc solutions for persistence, coordination, security, deployment, memory, etc.
-HERMES is that OS.
+TRISMEGISTUS is that OS.
 
 ## Architecture: Kernel + Subsystems
 
@@ -45,7 +45,7 @@ HERMES is that OS.
 
 ## Novel Integration Points (What Makes This Greater Than Sum of Parts)
 
-1. **Agent Birth Pipeline**: When a new agent joins HERMES:
+1. **Agent Birth Pipeline**: When a new agent joins TRISMEGISTUS:
    - PASSPORT registers identity + issues credentials
    - CONSTITUTION enforces rights + responsibilities
    - COLLECTIVE inherits shared knowledge
@@ -136,7 +136,7 @@ HERMES is that OS.
 
 ## CLI Design
 
-`hermes init` — Initialize HERMES
+`hermes init` — Initialize TRISMEGISTUS
 `hermes agent create <name>` — Create new agent (full birth pipeline)
 `hermes agent list` — List all agents
 `hermes agent logs <name>` — View agent logs
@@ -153,6 +153,6 @@ HERMES is that OS.
 
 ## This Solves THE Big Problem
 
-**The Agent OS Problem**: Today, building a multi-agent system requires duct-taping together 20+ tools, each with different APIs, data formats, and assumptions. HERMES provides a unified operating system where agents are first-class citizens — with identity, memory, communication, security, governance, finance, and evolution built in.
+**The Agent OS Problem**: Today, building a multi-agent system requires duct-taping together 20+ tools, each with different APIs, data formats, and assumptions. TRISMEGISTUS provides a unified operating system where agents are first-class citizens — with identity, memory, communication, security, governance, finance, and evolution built in.
 
-This is what Kubernetes was for containers. This is what Linux was for processes. HERMES is for agents.
+This is what Kubernetes was for containers. This is what Linux was for processes. TRISMEGISTUS is for agents.

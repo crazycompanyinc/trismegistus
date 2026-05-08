@@ -1,8 +1,8 @@
 import pytest
 from httpx import ASGITransport, AsyncClient
 
-from hermes.api.rest import create_app
-from hermes.kernel import Kernel
+from trismegistus.api.rest import create_app
+from trismegistus.kernel import Kernel
 
 
 def make_client():
