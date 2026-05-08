@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+tests/test_api.py
+tests/test_cli.py
+tests/test_integration.py
+tests/test_kernel.py
+tests/test_subsystems.py
+trismegistus.egg-info/PKG-INFO
+trismegistus.egg-info/SOURCES.txt
+trismegistus.egg-info/dependency_links.txt
+trismegistus.egg-info/entry_points.txt
+trismegistus.egg-info/requires.txt
+trismegistus.egg-info/top_level.txt

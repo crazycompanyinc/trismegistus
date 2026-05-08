@@ -1,0 +1,3 @@
+database: trismegistus.db
+subsystems:
+  enabled: all

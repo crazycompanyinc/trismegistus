@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: trismegistus
+Version: 0.1.0
+Summary: TRISMEGISTUS: The Agent Operating System
+Requires-Python: >=3.10
+Requires-Dist: click>=8.1
+Requires-Dist: fastapi>=0.100
+Requires-Dist: pydantic>=2
+Requires-Dist: pyyaml>=6
+Requires-Dist: uvicorn>=0.23
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
+Requires-Dist: pytest-asyncio>=0.21; extra == "test"
+Requires-Dist: httpx>=0.24; extra == "test"
