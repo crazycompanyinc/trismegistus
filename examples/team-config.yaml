@@ -1,0 +1,12 @@
+team: core-platform
+agents:
+  - name: CTO
+    role: architect
+  - name: Developer
+    role: builder
+  - name: Reviewer
+    role: reviewer
+  - name: Security
+    role: security
+  - name: DevOps
+    role: operations

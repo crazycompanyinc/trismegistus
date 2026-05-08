@@ -1,0 +1,8 @@
+scenario: incident-response
+steps:
+  - sentry.detect
+  - causalchain.analyze
+  - oracle.predict
+  - resurrection.restore
+  - sentinel.respond
+  - forge.propose_fix
